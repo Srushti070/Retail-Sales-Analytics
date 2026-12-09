@@ -53,9 +53,13 @@ An end-to-end data analytics project analysing the sales performance, estimated 
 
 Revenue and gross profit are estimated using product list prices, unit costs and quantities. The dataset does not provide actual transaction prices, discounts or returns.
 
+
 ## Project Status
 
-In Progress — Dataset Collection Completed
+- [x] Milestone 1 - Project Setup
+- [x] Milestone 2 - Dataset Collection and Understanding
+- [x] Milestone 3 - Database Setup, Data Import and Validation
+- [ ] Milestone 4 - Data Cleaning and Transformation
 
 ## Author
 
