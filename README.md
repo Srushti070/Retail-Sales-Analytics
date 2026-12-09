@@ -1,9 +1,22 @@
-# Retail Sales & Profitability Analysis
+# Global Electronics Retail Sales & Profitability Analysis
 
 ## Project Overview
-An end-to-end data analytics project focused on analysing retail sales, profitability, customer behaviour, product performance and regional sales trends.
+
+An end-to-end data analytics project analysing the sales performance, estimated profitability, customer behaviour, product performance and store efficiency of a fictitious global electronics retailer.
+
+## Dataset
+
+- Source: Maven Analytics — Global Electronics Retailer
+- Sales Records: 62,884
+- Unique Orders: 26,326
+- Customers: 15,266
+- Products: 2,517
+- Stores: 67 (66 physical stores and 1 online store)
+- Sales Period: January 2016 – February 2021
+- Business Data Tables: 5
 
 ## Tech Stack
+
 - MySQL
 - SQL
 - Microsoft Excel
@@ -12,15 +25,38 @@ An end-to-end data analytics project focused on analysing retail sales, profitab
 - Git and GitHub
 
 ## Project Objectives
-- Analyse revenue and profitability.
+
+- Analyse estimated revenue and gross profitability.
 - Identify high-performing and low-performing products.
-- Evaluate regional sales performance.
-- Analyse customer purchasing patterns.
-- Understand the impact of discounts on profitability.
+- Evaluate geographical sales performance.
+- Analyse customer purchasing behaviour.
+- Compare online and offline sales channels.
+- Evaluate store performance and operational efficiency.
+- Analyse delivery performance.
+- Analyse monthly and yearly sales trends.
 - Develop an interactive business intelligence dashboard.
 
+## Project Workflow
+
+1. Environment Setup
+2. Dataset Collection
+3. SQL Database Creation
+4. Data Cleaning
+5. Exploratory Data Analysis
+6. Data Modelling
+7. DAX Calculations
+8. Dashboard Development
+9. Business Insights
+10. GitHub Publication
+
+## Data Limitations
+
+Revenue and gross profit are estimated using product list prices, unit costs and quantities. The dataset does not provide actual transaction prices, discounts or returns.
+
 ## Project Status
-In Progress — Environment Setup
+
+In Progress — Dataset Collection Completed
 
 ## Author
+
 Srushti Titarmare
