@@ -43,6 +43,10 @@ The project evaluates estimated profitability, product performance, customer pur
 
 The dataset represents a fictitious retailer. Master records include customers, products and stores without recorded transactions.
 
+**Dataset License:** Public Domain (Maven Analytics)
+
+**Power BI Report:** [Download PBIX](powerbi/Global_Retail_Sales_Analytics.pbix)
+
 ## Project Architecture
 
 ```mermaid
